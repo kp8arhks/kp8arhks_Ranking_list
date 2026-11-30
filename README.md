@@ -1,2 +1,13 @@
 # kp8arhks_Ranking_list
 每周自动记录 GitHub Trending 最火项目
+
+<!-- weekly-ranking:start -->
+## kp8arhks
+
+> 每周记一次，最新的一行在最上面；表格以外的内容不受影响。
+> 口径：GitHub Trending 周榜（全语言）；时间戳时区 Asia/Shanghai。
+
+| 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 13:20 | 2026-W49 | #4 [n8n-io/nod](https://github.com/n8n-io/nod)<br><sub>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on…</sub> | 5,328 | +2,065 | TypeScript | [kp8arhks/nod](https://github.com/kp8arhks/nod) |
+<!-- weekly-ranking:end -->
