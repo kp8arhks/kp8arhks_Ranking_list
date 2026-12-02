@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 21:10 | 2026-W49 | #3 [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br><sub>Keep your coding agent up to date with the latest web best practices</sub> | 12,341 | +1,487 | TypeScript | [kp8arhks/modern-web-guidance-src](https://github.com/kp8arhks/modern-web-guidance-src) |
 | 2026-12-01 18:20 | 2026-W49 | #10 [meta/astryx](https://github.com/meta/astryx)<br><sub>An open source design system that's fully customizable and agent ready</sub> | 34,210 | +1,655 | TypeScript | [kp8arhks/astryx](https://github.com/kp8arhks/astryx) |
 | 2026-11-30 13:20 | 2026-W49 | #4 [n8n-io/nod](https://github.com/n8n-io/nod)<br><sub>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on…</sub> | 5,328 | +2,065 | TypeScript | [kp8arhks/nod](https://github.com/kp8arhks/nod) |
 <!-- weekly-ranking:end -->
