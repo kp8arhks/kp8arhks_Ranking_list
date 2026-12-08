@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 17:20 | 2026-W50 | #8 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikT…</sub> | 82,128 | +3,959 | Python | [kp8arhks/last30days-skill](https://github.com/kp8arhks/last30days-skill) |
 | 2026-12-05 21:10 | 2026-W49 | #6 [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)<br><sub>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 dia…</sub> | 79,394 | +4,880 | HTML | [kp8arhks/diagram-design](https://github.com/kp8arhks/diagram-design) |
 | 2026-12-02 21:10 | 2026-W49 | #3 [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br><sub>Keep your coding agent up to date with the latest web best practices</sub> | 12,341 | +1,487 | TypeScript | [kp8arhks/modern-web-guidance-src](https://github.com/kp8arhks/modern-web-guidance-src) |
 | 2026-12-01 18:20 | 2026-W49 | #10 [meta/astryx](https://github.com/meta/astryx)<br><sub>An open source design system that's fully customizable and agent ready</sub> | 34,210 | +1,655 | TypeScript | [kp8arhks/astryx](https://github.com/kp8arhks/astryx) |
