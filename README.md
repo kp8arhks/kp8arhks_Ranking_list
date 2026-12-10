@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 12:10 | 2026-W50 | #2 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)<br><sub>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let…</sub> | 138,250 | +7,360 | — | [kp8arhks/awesome-design-md](https://github.com/kp8arhks/awesome-design-md) |
 | 2026-12-09 12:50 | 2026-W50 | #9 [jundot/omlx](https://github.com/jundot/omlx)<br><sub>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu b…</sub> | 25,185 | +1,007 | Python | [kp8arhks/omlx](https://github.com/kp8arhks/omlx) |
 | 2026-12-08 17:20 | 2026-W50 | #8 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikT…</sub> | 82,128 | +3,959 | Python | [kp8arhks/last30days-skill](https://github.com/kp8arhks/last30days-skill) |
 | 2026-12-05 21:10 | 2026-W49 | #6 [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)<br><sub>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 dia…</sub> | 79,394 | +4,880 | HTML | [kp8arhks/diagram-design](https://github.com/kp8arhks/diagram-design) |
