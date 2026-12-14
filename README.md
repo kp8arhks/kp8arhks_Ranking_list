@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 17:50 | 2026-W51 | #5 [jesdga95/basalt](https://github.com/jesdga95/basalt)<br><sub>Local inference engine optimized for NVIDIA Blackwell</sub> | 6,942 | +3,397 | C++ | [kp8arhks/basalt](https://github.com/kp8arhks/basalt) |
 | 2026-12-11 19:40 | 2026-W50 | #8 [jundot/omlx](https://github.com/jundot/omlx)<br><sub>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu b…</sub> | 25,433 | +1,179 | Python | [kp8arhks/omlx](https://github.com/kp8arhks/omlx) |
 | 2026-12-10 12:10 | 2026-W50 | #2 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)<br><sub>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let…</sub> | 138,250 | +7,360 | — | [kp8arhks/awesome-design-md](https://github.com/kp8arhks/awesome-design-md) |
 | 2026-12-09 12:50 | 2026-W50 | #9 [jundot/omlx](https://github.com/jundot/omlx)<br><sub>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu b…</sub> | 25,185 | +1,007 | Python | [kp8arhks/omlx](https://github.com/kp8arhks/omlx) |
