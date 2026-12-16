@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 20:40 | 2026-W51 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5…</sub> | 41,587 | +5,826 | JavaScript | [kp8arhks/context-mode](https://github.com/kp8arhks/context-mode) |
 | 2026-12-15 14:50 | 2026-W51 | #7 [koala73/worldmonitor](https://github.com/koala73/worldmonitor)<br><sub>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts,…</sub> | 94,834 | +3,140 | TypeScript | [kp8arhks/worldmonitor](https://github.com/kp8arhks/worldmonitor) |
 | 2026-12-14 17:50 | 2026-W51 | #5 [jesdga95/basalt](https://github.com/jesdga95/basalt)<br><sub>Local inference engine optimized for NVIDIA Blackwell</sub> | 6,942 | +3,397 | C++ | [kp8arhks/basalt](https://github.com/kp8arhks/basalt) |
 | 2026-12-11 19:40 | 2026-W50 | #8 [jundot/omlx](https://github.com/jundot/omlx)<br><sub>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu b…</sub> | 25,433 | +1,179 | Python | [kp8arhks/omlx](https://github.com/kp8arhks/omlx) |
