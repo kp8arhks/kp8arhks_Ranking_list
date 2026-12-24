@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 11:10 | 2026-W52 | #10 [commaai/openpilot](https://github.com/commaai/openpilot)<br><sub>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ su…</sub> | 66,671 | +1,937 | Python | [kp8arhks/openpilot](https://github.com/kp8arhks/openpilot) |
 | 2026-12-23 20:50 | 2026-W52 | #8 [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)<br><sub>Skills for the Gemini API, SDK and model/agent interactions</sub> | 7,832 | +2,379 | Python | [kp8arhks/gemini-skills](https://github.com/kp8arhks/gemini-skills) |
 | 2026-12-18 08:10 | 2026-W51 | #4 [langbot-app/LangBot](https://github.com/langbot-app/LangBot)<br><sub>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack…</sub> | 25,584 | +4,378 | Python | [kp8arhks/LangBot](https://github.com/kp8arhks/LangBot) |
 | 2026-12-16 20:40 | 2026-W51 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5…</sub> | 41,587 | +5,826 | JavaScript | [kp8arhks/context-mode](https://github.com/kp8arhks/context-mode) |
