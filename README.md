@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 10:20 | 2026-W53 | #2 [openhackai/OpenHack](https://github.com/openhackai/OpenHack)<br><sub>The #1 Open Source Pentest Harness</sub> | 6,251 | +3,707 | TypeScript | [kp8arhks/OpenHack](https://github.com/kp8arhks/OpenHack) |
 | 2026-12-27 16:50 | 2026-W52 | #9 [Thysrael/Horizon](https://github.com/Thysrael/Horizon)<br><sub>📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达</sub> | 20,096 | +2,691 | Python | [kp8arhks/Horizon](https://github.com/kp8arhks/Horizon) |
 | 2026-12-26 12:20 | 2026-W52 | #4 [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alt…</sub> | 14,501 | +4,169 | Rust | [kp8arhks/anarlog](https://github.com/kp8arhks/anarlog) |
 | 2026-12-24 11:10 | 2026-W52 | #10 [commaai/openpilot](https://github.com/commaai/openpilot)<br><sub>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ su…</sub> | 66,671 | +1,937 | Python | [kp8arhks/openpilot](https://github.com/kp8arhks/openpilot) |
