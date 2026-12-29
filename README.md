@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 09:00 | 2026-W53 | #3 [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)<br><sub>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</sub> | 14,699 | +7,825 | Python | [kp8arhks/reverse-api-engineer](https://github.com/kp8arhks/reverse-api-engineer) |
 | 2026-12-28 10:20 | 2026-W53 | #2 [openhackai/OpenHack](https://github.com/openhackai/OpenHack)<br><sub>The #1 Open Source Pentest Harness</sub> | 6,251 | +3,707 | TypeScript | [kp8arhks/OpenHack](https://github.com/kp8arhks/OpenHack) |
 | 2026-12-27 16:50 | 2026-W52 | #9 [Thysrael/Horizon](https://github.com/Thysrael/Horizon)<br><sub>📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达</sub> | 20,096 | +2,691 | Python | [kp8arhks/Horizon](https://github.com/kp8arhks/Horizon) |
 | 2026-12-26 12:20 | 2026-W52 | #4 [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alt…</sub> | 14,501 | +4,169 | Rust | [kp8arhks/anarlog](https://github.com/kp8arhks/anarlog) |
